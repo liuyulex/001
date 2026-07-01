@@ -1,0 +1,33 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "后端 + 前端 (调试)",
+      "type": "node",
+      "request": "launch",
+      "program": "${workspaceFolder}/server/server.js",
+      "console": "integratedTerminal",
+      "preLaunchTask": "启动 Vite 开发服务器",
+      "serverReadyAction": {
+        "pattern": "🚀 Server running on port ([0-9]+)",
+        "uriFormat": "http://localhost:5173",
+        "action": "openExternally"
+      }
+    },
+    {
+      "name": "仅前端 (Vite Dev)",
+      "type": "chrome",
+      "request": "launch",
+      "url": "http://localhost:5173",
+      "preLaunchTask": "启动 Vite 开发服务器",
+      "webRoot": "${workspaceFolder}/src"
+    },
+    {
+      "name": "仅后端 (端口 3000)",
+      "type": "node",
+      "request": "launch",
+      "program": "${workspaceFolder}/server/server.js",
+      "console": "integratedTerminal"
+    }
+  ]
+}

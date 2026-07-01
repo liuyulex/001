@@ -1,0 +1,18 @@
+0 verbose cli D:\Nodejs Official\node.exe D:\Nodejs Official\node_modules\npm\bin\npm-cli.js
+1 info using npm@11.13.0
+2 info using node@v24.16.0
+3 silly config load:file:D:\Nodejs Official\node_modules\npm\npmrc
+4 silly config load:file:D:\暂存\项目\001\game-project\.npmrc
+5 silly config load:file:C:\Users\we309\.npmrc
+6 silly config load:file:D:\Nodejs Official\node_global\etc\npmrc
+7 verbose title npm exec vite build
+8 verbose argv "exec" "--" "vite" "build"
+9 verbose logfile logs-max:10 dir:D:\暂存\项目\001\.npm-cache\_logs\2026-06-28T16_28_01_523Z-
+10 verbose logfile D:\暂存\项目\001\.npm-cache\_logs\2026-06-28T16_28_01_523Z-debug-0.log
+11 silly logfile done cleaning log files
+12 verbose cwd D:\暂存\项目\001\game-project
+13 verbose os Windows_NT 10.0.26200
+14 verbose node v24.16.0
+15 verbose npm  v11.13.0
+16 verbose exit 0
+17 info ok

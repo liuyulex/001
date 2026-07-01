@@ -1,0 +1,174 @@
+0 verbose cli D:\Nodejs Official\node.exe D:\Nodejs Official\node_modules\npm\bin\npm-cli.js
+1 info using npm@11.13.0
+2 info using node@v24.16.0
+3 silly config load:file:D:\Nodejs Official\node_modules\npm\npmrc
+4 silly config load:file:C:\Users\we309\AppData\Local\Microsoft\TypeScript\6.0\.npmrc
+5 silly config load:file:C:\Users\we309\.npmrc
+6 silly config load:file:D:\Nodejs Official\node_global\etc\npmrc
+7 verbose title npm install @types/express@ts6.0 @types/cors@ts6.0 @types/react@ts6.0
+8 verbose argv "install" "--ignore-scripts" "@types/express@ts6.0" "@types/cors@ts6.0" "@types/react@ts6.0" "--save-dev" "--user-agent" "typesInstaller/6.0.3"
+9 verbose logfile logs-max:10 dir:D:\暂存\项目\001\.npm-cache\_logs\2026-06-29T00_56_04_329Z-
+10 verbose logfile D:\暂存\项目\001\.npm-cache\_logs\2026-06-29T00_56_04_329Z-debug-0.log
+11 silly logfile done cleaning log files
+12 silly packumentCache heap:4496293888 maxSize:1124073472 maxEntrySize:562036736
+13 silly packumentCache corgi:https://registry.npmjs.org/@types%2fexpress cache-miss
+14 silly packumentCache corgi:https://registry.npmjs.org/@types%2fcors cache-miss
+15 silly packumentCache corgi:https://registry.npmjs.org/@types%2freact cache-miss
+16 http fetch GET 200 https://registry.npmjs.org/@types%2fexpress 1427ms (cache miss)
+17 silly packumentCache corgi:https://registry.npmjs.org/@types%2fexpress set size:undefined disposed:false
+18 http fetch GET 200 https://registry.npmjs.org/@types%2freact 2181ms (cache miss)
+19 silly packumentCache corgi:https://registry.npmjs.org/@types%2freact set size:undefined disposed:false
+20 http fetch GET https://registry.npmjs.org/@types%2fcors attempt 1 failed with ECONNRESET
+21 http fetch GET 200 https://registry.npmjs.org/@types%2fcors 26999ms attempt #2 (cache miss)
+22 silly packumentCache corgi:https://registry.npmjs.org/@types%2fcors set size:undefined disposed:false
+23 silly idealTree buildDeps
+24 silly fetch manifest @types/express@5.0.6
+25 silly packumentCache full:https://registry.npmjs.org/@types%2fexpress cache-miss
+26 http fetch GET 200 https://registry.npmjs.org/@types%2fexpress 364ms (cache miss)
+27 silly packumentCache full:https://registry.npmjs.org/@types%2fexpress set size:undefined disposed:false
+28 silly fetch manifest @types/react@19.2.17
+29 silly packumentCache full:https://registry.npmjs.org/@types%2freact cache-miss
+30 http fetch GET 200 https://registry.npmjs.org/@types%2freact 1252ms (cache miss)
+31 silly packumentCache full:https://registry.npmjs.org/@types%2freact set size:undefined disposed:false
+32 silly fetch manifest @types/cors@2.8.19
+33 silly packumentCache full:https://registry.npmjs.org/@types%2fcors cache-miss
+34 http fetch GET 200 https://registry.npmjs.org/@types%2fcors 909ms (cache miss)
+35 silly packumentCache full:https://registry.npmjs.org/@types%2fcors set size:undefined disposed:false
+36 silly placeDep ROOT @types/cors@2.8.19 OK for:  want: 2.8.19
+37 silly placeDep ROOT @types/express@5.0.6 OK for:  want: 5.0.6
+38 silly placeDep ROOT @types/react@19.2.17 OK for:  want: 19.2.17
+39 silly fetch manifest @types/node@*
+40 silly packumentCache full:https://registry.npmjs.org/@types%2fnode cache-miss
+41 silly fetch manifest @types/body-parser@*
+42 silly packumentCache full:https://registry.npmjs.org/@types%2fbody-parser cache-miss
+43 silly fetch manifest @types/serve-static@^2
+44 silly packumentCache full:https://registry.npmjs.org/@types%2fserve-static cache-miss
+45 silly fetch manifest @types/express-serve-static-core@^5.0.0
+46 silly packumentCache full:https://registry.npmjs.org/@types%2fexpress-serve-static-core cache-miss
+47 silly fetch manifest csstype@^3.2.2
+48 silly packumentCache full:https://registry.npmjs.org/csstype cache-miss
+49 http fetch GET 200 https://registry.npmjs.org/@types%2fbody-parser 304ms (cache miss)
+50 silly packumentCache full:https://registry.npmjs.org/@types%2fbody-parser set size:undefined disposed:false
+51 http fetch GET 200 https://registry.npmjs.org/@types%2fserve-static 305ms (cache miss)
+52 silly packumentCache full:https://registry.npmjs.org/@types%2fserve-static set size:undefined disposed:false
+53 http fetch GET 200 https://registry.npmjs.org/csstype 1340ms (cache revalidated)
+54 silly packumentCache full:https://registry.npmjs.org/csstype set size:274189 disposed:false
+55 http fetch GET 200 https://registry.npmjs.org/@types%2fnode 1367ms (cache revalidated)
+56 silly packumentCache full:https://registry.npmjs.org/@types%2fnode set size:11062724 disposed:false
+57 http fetch GET 200 https://registry.npmjs.org/@types%2fexpress-serve-static-core 1522ms (cache miss)
+58 silly packumentCache full:https://registry.npmjs.org/@types%2fexpress-serve-static-core set size:undefined disposed:false
+59 silly placeDep ROOT @types/node@26.0.1 OK for: @types/cors@2.8.19 want: *
+60 silly fetch manifest undici-types@~8.3.0
+61 silly packumentCache full:https://registry.npmjs.org/undici-types cache-miss
+62 http fetch GET 200 https://registry.npmjs.org/undici-types 366ms (cache miss)
+63 silly packumentCache full:https://registry.npmjs.org/undici-types set size:undefined disposed:false
+64 silly placeDep ROOT @types/body-parser@1.19.6 OK for: @types/express@5.0.6 want: *
+65 silly placeDep ROOT @types/express-serve-static-core@5.1.1 OK for: @types/express@5.0.6 want: ^5.0.0
+66 silly placeDep ROOT @types/serve-static@2.2.0 OK for: @types/express@5.0.6 want: ^2
+67 silly fetch manifest @types/connect@*
+68 silly packumentCache full:https://registry.npmjs.org/@types%2fconnect cache-miss
+69 silly fetch manifest @types/qs@*
+70 silly packumentCache full:https://registry.npmjs.org/@types%2fqs cache-miss
+71 silly fetch manifest @types/send@*
+72 silly packumentCache full:https://registry.npmjs.org/@types%2fsend cache-miss
+73 silly fetch manifest @types/range-parser@*
+74 silly packumentCache full:https://registry.npmjs.org/@types%2frange-parser cache-miss
+75 silly fetch manifest @types/http-errors@*
+76 silly packumentCache full:https://registry.npmjs.org/@types%2fhttp-errors cache-miss
+77 http fetch GET 200 https://registry.npmjs.org/@types%2fconnect 280ms (cache miss)
+78 silly packumentCache full:https://registry.npmjs.org/@types%2fconnect set size:undefined disposed:false
+79 http fetch GET 200 https://registry.npmjs.org/@types%2frange-parser 322ms (cache miss)
+80 silly packumentCache full:https://registry.npmjs.org/@types%2frange-parser set size:undefined disposed:false
+81 http fetch GET 200 https://registry.npmjs.org/@types%2fhttp-errors 323ms (cache miss)
+82 silly packumentCache full:https://registry.npmjs.org/@types%2fhttp-errors set size:undefined disposed:false
+83 http fetch GET 200 https://registry.npmjs.org/@types%2fqs 326ms (cache miss)
+84 silly packumentCache full:https://registry.npmjs.org/@types%2fqs set size:undefined disposed:false
+85 http fetch GET 200 https://registry.npmjs.org/@types%2fsend 327ms (cache miss)
+86 silly packumentCache full:https://registry.npmjs.org/@types%2fsend set size:undefined disposed:false
+87 silly placeDep ROOT @types/connect@3.4.38 OK for: @types/body-parser@1.19.6 want: *
+88 silly placeDep ROOT @types/qs@6.15.1 OK for: @types/express-serve-static-core@5.1.1 want: *
+89 silly placeDep ROOT @types/range-parser@1.2.7 OK for: @types/express-serve-static-core@5.1.1 want: *
+90 silly placeDep ROOT @types/send@1.2.1 OK for: @types/express-serve-static-core@5.1.1 want: *
+91 silly placeDep ROOT undici-types@8.3.0 OK for: @types/node@26.0.1 want: ~8.3.0
+92 silly placeDep ROOT csstype@3.2.3 OK for: @types/react@19.2.17 want: ^3.2.2
+93 silly placeDep ROOT @types/http-errors@2.0.5 OK for: @types/serve-static@2.2.0 want: *
+94 silly reify moves {}
+95 silly audit bulk request {
+95 silly audit   'types-registry': [ '0.1.776' ],
+95 silly audit   '@types/cors': [ '2.8.19' ],
+95 silly audit   '@types/express': [ '5.0.6' ],
+95 silly audit   '@types/react': [ '19.2.17' ],
+95 silly audit   '@types/node': [ '26.0.1' ],
+95 silly audit   '@types/body-parser': [ '1.19.6' ],
+95 silly audit   '@types/express-serve-static-core': [ '5.1.1' ],
+95 silly audit   '@types/serve-static': [ '2.2.0' ],
+95 silly audit   '@types/connect': [ '3.4.38' ],
+95 silly audit   '@types/qs': [ '6.15.1' ],
+95 silly audit   '@types/range-parser': [ '1.2.7' ],
+95 silly audit   '@types/send': [ '1.2.1' ],
+95 silly audit   'undici-types': [ '8.3.0' ],
+95 silly audit   csstype: [ '3.2.3' ],
+95 silly audit   '@types/http-errors': [ '2.0.5' ]
+95 silly audit }
+96 http cache @types/http-errors@https://registry.npmjs.org/@types/http-errors/-/http-errors-2.0.5.tgz 0ms (cache hit)
+97 http cache undici-types@https://registry.npmjs.org/undici-types/-/undici-types-8.3.0.tgz 0ms (cache hit)
+98 http cache csstype@https://registry.npmjs.org/csstype/-/csstype-3.2.3.tgz 0ms (cache hit)
+99 http cache @types/range-parser@https://registry.npmjs.org/@types/range-parser/-/range-parser-1.2.7.tgz 0ms (cache hit)
+100 http cache @types/connect@https://registry.npmjs.org/@types/connect/-/connect-3.4.38.tgz 0ms (cache hit)
+101 http cache @types/qs@https://registry.npmjs.org/@types/qs/-/qs-6.15.1.tgz 0ms (cache hit)
+102 http cache @types/send@https://registry.npmjs.org/@types/send/-/send-1.2.1.tgz 0ms (cache hit)
+103 http cache @types/serve-static@https://registry.npmjs.org/@types/serve-static/-/serve-static-2.2.0.tgz 0ms (cache hit)
+104 http cache @types/express-serve-static-core@https://registry.npmjs.org/@types/express-serve-static-core/-/express-serve-static-core-5.1.1.tgz 0ms (cache hit)
+105 http cache @types/node@https://registry.npmjs.org/@types/node/-/node-26.0.1.tgz 0ms (cache hit)
+106 http cache @types/body-parser@https://registry.npmjs.org/@types/body-parser/-/body-parser-1.19.6.tgz 0ms (cache hit)
+107 silly tarball no local data for @types/http-errors@https://registry.npmjs.org/@types/http-errors/-/http-errors-2.0.5.tgz. Extracting by manifest.
+108 silly tarball no local data for undici-types@https://registry.npmjs.org/undici-types/-/undici-types-8.3.0.tgz. Extracting by manifest.
+109 http cache @types/react@https://registry.npmjs.org/@types/react/-/react-19.2.17.tgz 0ms (cache hit)
+110 http cache @types/cors@https://registry.npmjs.org/@types/cors/-/cors-2.8.19.tgz 0ms (cache hit)
+111 http cache @types/express@https://registry.npmjs.org/@types/express/-/express-5.0.6.tgz 0ms (cache hit)
+112 silly tarball no local data for @types/range-parser@https://registry.npmjs.org/@types/range-parser/-/range-parser-1.2.7.tgz. Extracting by manifest.
+113 silly tarball no local data for @types/connect@https://registry.npmjs.org/@types/connect/-/connect-3.4.38.tgz. Extracting by manifest.
+114 silly tarball no local data for @types/qs@https://registry.npmjs.org/@types/qs/-/qs-6.15.1.tgz. Extracting by manifest.
+115 silly tarball no local data for @types/send@https://registry.npmjs.org/@types/send/-/send-1.2.1.tgz. Extracting by manifest.
+116 silly tarball no local data for @types/serve-static@https://registry.npmjs.org/@types/serve-static/-/serve-static-2.2.0.tgz. Extracting by manifest.
+117 silly tarball no local data for @types/express-serve-static-core@https://registry.npmjs.org/@types/express-serve-static-core/-/express-serve-static-core-5.1.1.tgz. Extracting by manifest.
+118 silly tarball no local data for @types/node@https://registry.npmjs.org/@types/node/-/node-26.0.1.tgz. Extracting by manifest.
+119 silly tarball no local data for @types/body-parser@https://registry.npmjs.org/@types/body-parser/-/body-parser-1.19.6.tgz. Extracting by manifest.
+120 silly tarball no local data for @types/react@https://registry.npmjs.org/@types/react/-/react-19.2.17.tgz. Extracting by manifest.
+121 silly tarball no local data for @types/cors@https://registry.npmjs.org/@types/cors/-/cors-2.8.19.tgz. Extracting by manifest.
+122 silly tarball no local data for @types/express@https://registry.npmjs.org/@types/express/-/express-5.0.6.tgz. Extracting by manifest.
+123 http fetch POST 200 https://registry.npmjs.org/-/npm/v1/security/advisories/bulk 268ms
+124 silly audit report {}
+125 http fetch GET 200 https://registry.npmjs.org/@types/connect/-/connect-3.4.38.tgz 359ms (cache miss)
+126 http fetch GET 200 https://registry.npmjs.org/@types/range-parser/-/range-parser-1.2.7.tgz 362ms (cache miss)
+127 http fetch GET 200 https://registry.npmjs.org/@types/http-errors/-/http-errors-2.0.5.tgz 369ms (cache miss)
+128 http fetch GET 200 https://registry.npmjs.org/undici-types/-/undici-types-8.3.0.tgz 443ms (cache miss)
+129 http fetch GET 200 https://registry.npmjs.org/@types/send/-/send-1.2.1.tgz 1029ms (cache miss)
+130 http fetch GET 200 https://registry.npmjs.org/@types/cors/-/cors-2.8.19.tgz 1061ms (cache miss)
+131 http fetch GET 200 https://registry.npmjs.org/@types/serve-static/-/serve-static-2.2.0.tgz 1072ms (cache miss)
+132 http fetch GET 200 https://registry.npmjs.org/@types/body-parser/-/body-parser-1.19.6.tgz 1081ms (cache miss)
+133 http fetch GET 200 https://registry.npmjs.org/@types/express/-/express-5.0.6.tgz 1321ms (cache miss)
+134 http fetch GET 200 https://registry.npmjs.org/@types/react/-/react-19.2.17.tgz 1591ms (cache miss)
+135 http fetch GET 200 https://registry.npmjs.org/@types/qs/-/qs-6.15.1.tgz 1827ms (cache miss)
+136 http fetch GET 200 https://registry.npmjs.org/@types/express-serve-static-core/-/express-serve-static-core-5.1.1.tgz 2069ms (cache miss)
+137 http fetch GET 200 https://registry.npmjs.org/@types/node/-/node-26.0.1.tgz 2223ms (cache miss)
+138 silly ADD node_modules/@types/http-errors
+139 silly ADD node_modules/csstype
+140 silly ADD node_modules/undici-types
+141 silly ADD node_modules/@types/send
+142 silly ADD node_modules/@types/range-parser
+143 silly ADD node_modules/@types/qs
+144 silly ADD node_modules/@types/connect
+145 silly ADD node_modules/@types/serve-static
+146 silly ADD node_modules/@types/express-serve-static-core
+147 silly ADD node_modules/@types/body-parser
+148 silly ADD node_modules/@types/node
+149 silly ADD node_modules/@types/react
+150 silly ADD node_modules/@types/express
+151 silly ADD node_modules/@types/cors
+152 verbose cwd C:\Users\we309\AppData\Local\Microsoft\TypeScript\6.0
+153 verbose os Windows_NT 10.0.26200
+154 verbose node v24.16.0
+155 verbose npm  v11.13.0
+156 verbose exit 0
+157 info ok

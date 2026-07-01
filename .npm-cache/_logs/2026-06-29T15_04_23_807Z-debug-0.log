@@ -1,0 +1,16 @@
+0 verbose cli D:\Nodejs Official\node.exe D:\Nodejs Official\node_modules\npm\bin\npm-cli.js
+1 info using npm@11.13.0
+2 info using node@v24.16.0
+3 silly config load:file:D:\Nodejs Official\node_modules\npm\npmrc
+4 silly config load:file:C:\Users\we309\.npmrc
+5 silly config load:file:D:\Nodejs Official\node_global\etc\npmrc
+6 verbose title npm root
+7 verbose argv "root" "--global"
+8 verbose logfile logs-max:10 dir:D:\暂存\项目\001\.npm-cache\_logs\2026-06-29T15_04_23_807Z-
+9 verbose logfile D:\暂存\项目\001\.npm-cache\_logs\2026-06-29T15_04_23_807Z-debug-0.log
+10 verbose cwd D:\学习资料\Visual Studio Code\VSCode-win32-x64-1.124.2
+11 verbose os Windows_NT 10.0.26200
+12 verbose node v24.16.0
+13 verbose npm  v11.13.0
+14 verbose exit 0
+15 info ok

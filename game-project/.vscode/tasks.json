@@ -1,0 +1,21 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "启动 Vite 开发服务器",
+      "type": "shell",
+      "command": "npx vite",
+      "options": { "cwd": "${workspaceFolder}" },
+      "isBackground": true,
+      "problemMatcher": {
+        "owner": "custom",
+        "pattern": { "regexp": "Local: http://localhost:5173" },
+        "background": {
+          "activeOnStart": true,
+          "beginsPattern": "Local",
+          "endsPattern": "Local: http://localhost:5173"
+        }
+      }
+    }
+  ]
+}

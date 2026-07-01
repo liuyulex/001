@@ -1,0 +1,49 @@
+0 verbose cli D:\Nodejs Official\node.exe D:\Nodejs Official\node_modules\npm\bin\npm-cli.js
+1 info using npm@11.13.0
+2 info using node@v24.16.0
+3 silly config load:file:D:\Nodejs Official\node_modules\npm\npmrc
+4 silly config load:file:C:\Users\we309\AppData\Local\Microsoft\TypeScript\6.0\.npmrc
+5 silly config load:file:C:\Users\we309\.npmrc
+6 silly config load:file:D:\Nodejs Official\node_global\etc\npmrc
+7 verbose title npm install types-registry@latest
+8 verbose argv "install" "--ignore-scripts" "types-registry@latest"
+9 verbose logfile logs-max:10 dir:D:\暂存\项目\001\.npm-cache\_logs\2026-06-29T01_37_46_543Z-
+10 verbose logfile D:\暂存\项目\001\.npm-cache\_logs\2026-06-29T01_37_46_543Z-debug-0.log
+11 silly logfile start cleaning logs, removing 2 files
+12 silly packumentCache heap:4496293888 maxSize:1124073472 maxEntrySize:562036736
+13 silly logfile done cleaning log files
+14 silly packumentCache corgi:https://registry.npmjs.org/types-registry cache-miss
+15 http cache https://registry.npmjs.org/types-registry 32ms (cache hit)
+16 silly packumentCache corgi:https://registry.npmjs.org/types-registry set size:627942 disposed:false
+17 silly idealTree buildDeps
+18 silly fetch manifest types-registry@0.1.776
+19 silly packumentCache full:https://registry.npmjs.org/types-registry cache-miss
+20 http cache https://registry.npmjs.org/types-registry 14ms (cache hit)
+21 silly packumentCache full:https://registry.npmjs.org/types-registry set size:1363174 disposed:false
+22 silly placeDep ROOT types-registry@0.1.776 REPLACE for:  want: 0.1.776
+23 silly reify moves {}
+24 silly audit bulk request {
+24 silly audit   '@types/body-parser': [ '1.19.6' ],
+24 silly audit   '@types/connect': [ '3.4.38' ],
+24 silly audit   '@types/cors': [ '2.8.19' ],
+24 silly audit   '@types/express': [ '5.0.6' ],
+24 silly audit   '@types/express-serve-static-core': [ '5.1.1' ],
+24 silly audit   '@types/http-errors': [ '2.0.5' ],
+24 silly audit   '@types/node': [ '26.0.1' ],
+24 silly audit   '@types/qs': [ '6.15.1' ],
+24 silly audit   '@types/range-parser': [ '1.2.7' ],
+24 silly audit   '@types/react': [ '19.2.17' ],
+24 silly audit   '@types/send': [ '1.2.1' ],
+24 silly audit   '@types/serve-static': [ '2.2.0' ],
+24 silly audit   csstype: [ '3.2.3' ],
+24 silly audit   'undici-types': [ '8.3.0' ],
+24 silly audit   'types-registry': [ '0.1.776' ]
+24 silly audit }
+25 http fetch POST 200 https://registry.npmjs.org/-/npm/v1/security/advisories/bulk 1419ms
+26 silly audit report {}
+27 verbose cwd C:\Users\we309\AppData\Local\Microsoft\TypeScript\6.0
+28 verbose os Windows_NT 10.0.26200
+29 verbose node v24.16.0
+30 verbose npm  v11.13.0
+31 verbose exit 0
+32 info ok
