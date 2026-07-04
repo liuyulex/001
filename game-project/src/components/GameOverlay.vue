@@ -5,7 +5,7 @@
       <p>{{ overlay.msg }}</p>
       <div class="btns">
         <button class="btn btn-primary" @click="$emit(isOver?'restart':'resume')">{{ overlay.btn }}</button>
-        <button class="btn btn-secondary" @click="$emit('go-home')">🚪 Menu</button>
+        <button class="btn btn-secondary" @click="$emit('go-home')">Menu</button>
       </div>
     </div>
   </div>

@@ -2,7 +2,7 @@
   <div class="auth-page">
     <div class="auth-card">
       <div class="logo">
-        <div class="logo-icon">🏰</div>
+        <div class="logo-icon"></div>
         <h1>方舟塔防</h1>
         <p>输入昵称，加入战斗</p>
       </div>
@@ -69,7 +69,8 @@ function login() {
   color:#e2e8f0;
 }
 .logo { text-align:center; margin-bottom:28px }
-.logo-icon { font-size:48px; margin-bottom:4px }
+.logo-icon { width:64px; height:64px; margin:0 auto 8px; background:linear-gradient(135deg,#6366f1,#7c3aed); border-radius:16px }
+/* 替换为 <img src="logo.png"> 即可 */
 .logo h1 { font-size:26px; margin:4px 0 6px;
   background:linear-gradient(90deg,#818cf8,#c084fc);
   -webkit-background-clip:text; -webkit-text-fill-color:transparent;

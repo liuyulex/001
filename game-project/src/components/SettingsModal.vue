@@ -2,7 +2,7 @@
   <div class="modal-overlay" @click.self="$emit('close')">
     <div class="modal-content">
       <div class="modal-header">
-        <span class="modal-title">⚙️ 设置</span>
+        <span class="modal-title">设置</span>
         <button class="modal-close" @click="$emit('close')">✕</button>
       </div>
 
@@ -25,7 +25,7 @@
 
       <!-- 助理切换 -->
       <div class="section">
-        <div class="section-title">👤 助理选择</div>
+        <div class="section-title">助理选择</div>
         <div class="as-grid">
           <div
             class="as-item"
@@ -33,7 +33,7 @@
             v-for="a in assistantList" :key="a.id"
             @click="selectAssistant(a.id)"
           >
-            <span class="as-emoji">{{ a.emoji }}</span>
+            <img :src="a.portraitUrl" class="as-icon" />
             <span class="as-name">{{ a.name }}</span>
           </div>
         </div>
@@ -41,7 +41,7 @@
 
       <!-- 背景切换 -->
       <div class="section">
-        <div class="section-title">🖼️ 主界面背景</div>
+        <div class="section-title">主界面背景</div>
         <div class="bg-grid">
           <div
             class="bg-item"
@@ -68,8 +68,8 @@ import { computed } from 'vue'
 import { useRouter } from 'vue-router'
 import { BG_IMAGES, ASSISTANTS } from '../game/constants.js'
 
-const props = defineProps({ currentBg: String, currentAssistant: String })
-const emit = defineEmits(['close', 'changeBg', 'changeAssistant'])
+defineProps({ currentBg: String, currentAssistant: String })
+const emit = defineEmits(['close', 'change-bg', 'change-assistant'])
 const router = useRouter()
 
 const bgList = BG_IMAGES
@@ -81,8 +81,8 @@ function bgPreviewStyle(bg) {
   return { backgroundImage: `url(${thumb})` }
 }
 
-function selectBg(id) { emit('changeBg', id) }
-function selectAssistant(id) { emit('changeAssistant', id) }
+function selectBg(id) { emit('change-bg', id) }
+function selectAssistant(id) { emit('change-assistant', id) }
 
 const user = computed(() => {
   try { return JSON.parse(localStorage.getItem('user')) } catch { return { nickname: '未知' } }
@@ -184,7 +184,7 @@ function logout() {
 }
 .as-item:hover { background: rgba(255,255,255,.06); border-color: rgba(255,255,255,.15) }
 .as-item.active { background: rgba(255,215,0,.1); border-color: #ffd700 }
-.as-emoji { font-size: 2em; display: block; margin-bottom: 4px }
+.as-icon { width:44px; height:44px; display:block; margin:0 auto 4px; border-radius:50%; object-fit:cover; background:rgba(255,255,255,.1) }
 .as-name { font-size: .72em; color: #c0c0c0 }
 .as-item.active .as-name { color: #ffd700; font-weight: bold }
 

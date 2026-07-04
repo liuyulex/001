@@ -116,7 +116,7 @@ export class GameMap {
   canPlace(col, row, towers) {
     if (col < 0 || col >= this.cols || row < 0 || row >= this.rows) return false
     const t = this.tiles[row][col]
-    if (t !== TILE.TOWER_SLOT && t !== TILE.GRASS) return false
+    if (t !== TILE.TOWER_SLOT) return false
     return !towers.some(t => t.gridCol === col && t.gridRow === row)
   }
 
@@ -239,10 +239,10 @@ export class GameMap {
     ctx.strokeStyle = '#fff'; ctx.lineWidth = 2; ctx.stroke()
 
     // 标识
-    ctx.font = `${ts * 0.45}px serif`
+    ctx.font = `bold ${ts * 0.45}px serif`
     ctx.textAlign = 'center'; ctx.textBaseline = 'middle'
     ctx.fillStyle = '#fff'
-    ctx.fillText('🏰', mx, my)
+    ctx.fillText('A', mx, my)
   }
 
   // ---- 出生点 ----
@@ -251,10 +251,10 @@ export class GameMap {
     ctx.fillStyle = COLORS.SPAWN_RED
     ctx.beginPath(); ctx.arc(mx, my, ts * 0.35, 0, Math.PI * 2); ctx.fill()
     ctx.strokeStyle = 'rgba(255,80,80,0.9)'; ctx.lineWidth = 2; ctx.stroke()
-    ctx.font = `${ts * 0.35}px serif`
+    ctx.font = `bold ${ts * 0.35}px serif`
     ctx.textAlign = 'center'; ctx.textBaseline = 'middle'
     ctx.fillStyle = '#fff'
-    ctx.fillText('👾', mx, my)
+    ctx.fillText('S', mx, my)
   }
 
   // ---- 墙壁 ----

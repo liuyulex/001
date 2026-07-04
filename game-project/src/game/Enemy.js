@@ -16,10 +16,4 @@ export class Enemy extends Unit {
     else { const m=(this.curSpeed*dt)/16; this.x+=dx/d*m; this.y+=dy/d*m }
   }
   applySlow(f,d) { this.curSpeed=this.speed*f; this.slowTimer=d }
-  draw(ctx) {
-    ctx.fillStyle=this.color; ctx.beginPath(); ctx.arc(this.x,this.y,this.size,0,Math.PI*2); ctx.fill()
-    ctx.strokeStyle='#000'; ctx.lineWidth=2; ctx.stroke()
-    if (this.slowTimer>0) { ctx.strokeStyle='#64d2ff'; ctx.beginPath(); ctx.arc(this.x,this.y,this.size+4,0,Math.PI*2); ctx.stroke() }
-    this.drawHpBar(ctx, this.size*2, this.size+10)
-  }
 }
